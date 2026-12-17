@@ -248,14 +248,14 @@
     }),
     mk({
       id: "lm-1500-beli-50-bonus-1-gr3-des", brand: "Le Minerale",
-      name: "Pembelian LM 1500ml Beli 50 Karton Bonus 1 Karton GRSM 3A, 3B, 3C",
+      name: "Pembelian LM 600ml Beli 50 Karton Bonus 1 Karton LM 330ml GRSM 3A, 3B, 3C",
       no: "BEV/SUN/26/11/9279", start: "2026-11-17", end: "2026-12-27", batas: "29 Maret 2027",
       periode: "17 Nov – 27 Des 2026", area: "GRSM 3 (3A, 3B, 3C)", outlet: "All channel Grosir, Gromin, dan SO",
-      produk: "Le Minerale 1500ml",
+      produk: "Le Minerale 600ml (bonus LM 330ml)",
       klaim: "17 Nov – 16 Des, 17 – 27 Des 2026",
       tags: ["Grosir", "Gromin", "SO", "GRSM 3A,3B,3C", "Bonus produk", "Memorandum"],
-      keywords: ["lm", "le minerale", "1500ml", "1,5 liter", "beli 50", "bonus 1 karton", "grsm 3", "3a", "3b", "3c"],
-      offers: [{l: "Beli 50 karton LM 1500ml", b: "Bonus 1 karton LM 1500ml", s: "Berlaku kelipatan"}],
+      keywords: ["lm", "le minerale", "600ml", "330ml", "1500ml", "1,5 liter", "beli 50", "bonus 1 karton", "grsm 3", "3a", "3b", "3c"],
+      offers: [{l: "Beli 50 karton LM 600ml", b: "Bonus 1 karton LM 330ml", s: "Berlaku kelipatan"}],
       memos: [{
         no: "00132/ZAP4/11/2026/MTFJ",
         summary: "Perubahan judul dan mekanisme: LM 330ml tidak lagi ikut hitungan.",
@@ -264,10 +264,18 @@
           "Mekanisme poin 3: setiap pembelian 50 karton LM 1500ml mendapat bonus 1 karton LM 1500ml (sebelumnya: 50 karton LM 1500ml/LM 330ml, boleh mix)."
         ],
         pdf: pdf("memo-lm-1500-beli-50-bonus-1-gr3-des")
+      }, {
+        no: "00607/ZAP4/12/2026/IBDM",
+        summary: "Perubahan judul dan mekanisme: beli LM 600ml, bonus LM 330ml.",
+        changes: [
+          "Judul sekarang: Pembelian LM 600ml Beli 50 Karton Bonus 1 Karton GRSM 3A, 3B, 3C (sebelumnya: LM 1500ml).",
+          "Mekanisme poin 3: setiap pembelian 50 karton LM 600ml mendapat bonus 1 karton LM 330ml (sebelumnya: 50 karton LM 1500ml bonus 1 karton LM 1500ml)."
+        ],
+        pdf: pdf("memo2-lm-1500-beli-50-bonus-1-gr3-des")
       }],
       mech: [
         "Berlaku untuk channel All Grosir, Gromin, dan SO, area GRSM 3A, 3B, 3C.",
-        "Setiap pembelian 50 karton LM 1500ml mendapat bonus 1 karton LM 1500ml (menurut memorandum; surat asli masih menulis LM 1500ml/LM 330ml boleh mix).",
+        "Setiap pembelian 50 karton LM 600ml mendapat bonus 1 karton LM 330ml (menurut memorandum terbaru; surat asli masih menulis LM 1500ml/LM 330ml).",
         "Berlaku kelipatan.",
         "Program di-setting di Matrix.",
         "Bonus outlet dibayarkan lebih dulu oleh CNS/Subdist, kemudian CNS/Subdist klaim ke PT TFJ."
